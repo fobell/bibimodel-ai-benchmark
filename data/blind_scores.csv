@@ -1,0 +1,48 @@
+model,category,job,bibi_score,blind_quality,reliability_pct,cost_per_usable_usd,unit,last_checked,source_url
+"GPT Image 2.5",Image,"Commercial & bilingual posters (1K)",87,76,100,0.025,"USD per poster",2026-11-01,https://www.bibimodel.com/image/posters/
+"GPT Image 2.5",Image,"Social covers & thumbnails (1K)",81,66,100,0.025,"USD per cover",2026-12-05,https://www.bibimodel.com/image/social-covers/
+"GPT Image 2.5",Image,"Professional headshots (1K)",81,66,100,0.025,"USD per headshot",2026-12-05,https://www.bibimodel.com/image/headshots/
+"GPT Image 2.5",Image,"Ecommerce product photos (1K)",80,64,100,0.025,"USD per photo",2026-11-01,https://www.bibimodel.com/image/product-photos/
+"GPT Image 2.5",Image,"Character reference sheets (2K)",79,67,90,0.05,"USD per sheet",2026-12-05,https://www.bibimodel.com/image/character-sheets/
+"Seedream 5.0 Pro",Image,"Commercial & bilingual posters (1K)",77,74,100,0.063,"USD per poster",2026-11-01,https://www.bibimodel.com/image/posters/
+"MiniMax H3",Video,"Realistic human video (5 s)",76,57,100,0.5,"USD per clip",2026-12-05,https://www.bibimodel.com/video/realistic-human-video/
+"MiniMax H3",Video,"Vertical product video ads (10 s)",76,66,83,1,"USD per ad",2026-12-05,https://www.bibimodel.com/video/product-ads/
+"Gemini Omni 1.1 Flash",Video,"Vertical product video ads (10 s)",75,65,100,1.5,"USD per ad",2026-12-05,https://www.bibimodel.com/video/product-ads/
+"Nano Banana 2.1",Image,"Commercial & bilingual posters (1K)",74,72,100,0.075,"USD per poster",2026-11-01,https://www.bibimodel.com/image/posters/
+"Wan 3.0",Video,"Vertical product video ads (10 s)",73,58,83,0.88,"USD per ad",2026-12-05,https://www.bibimodel.com/video/product-ads/
+"Grok Video 1.5",Video,"Realistic human video (5 s)",73,66,100,1.13,"USD per clip",2026-12-05,https://www.bibimodel.com/video/realistic-human-video/
+"Seedream 5.0 Pro",Image,"Ecommerce product photos (1K)",72,66,100,0.063,"USD per photo",2026-11-01,https://www.bibimodel.com/image/product-photos/
+"Grok Image 2.0",Image,"Character reference sheets (2K)",72,66,100,0.13,"USD per sheet",2026-12-05,https://www.bibimodel.com/image/character-sheets/
+"Wan 3.0",Video,"Realistic human video (5 s)",72,57,81,0.5,"USD per clip",2026-12-05,https://www.bibimodel.com/video/realistic-human-video/
+"Nano Banana 2.1",Image,"Social covers & thumbnails (1K)",71,67,100,0.075,"USD per cover",2026-12-05,https://www.bibimodel.com/image/social-covers/
+"Gemini Omni 1.1 Flash",Video,"Realistic human video (5 s)",71,58,94,0.75,"USD per clip",2026-12-05,https://www.bibimodel.com/video/realistic-human-video/
+"Seedream 5.0 Pro",Image,"Social covers & thumbnails (1K)",69,63,95,0.066,"USD per cover",2026-12-05,https://www.bibimodel.com/image/social-covers/
+"Kling 4.0",Video,"Realistic human video (5 s)",69,54,88,0.64,"USD per clip",2026-12-05,https://www.bibimodel.com/video/realistic-human-video/
+"Seedream 5.0 Pro",Image,"Professional headshots (1K)",68,59,100,0.063,"USD per headshot",2026-12-05,https://www.bibimodel.com/image/headshots/
+"Grok Image 2.0",Image,"Commercial & bilingual posters (1K)",68,67,100,0.1,"USD per poster",2026-11-01,https://www.bibimodel.com/image/posters/
+"Nano Banana 2.1",Image,"Ecommerce product photos (1K)",67,66,81,0.075,"USD per photo",2026-11-01,https://www.bibimodel.com/image/product-photos/
+"FLUX 3 Image",Image,"Character reference sheets (2K)",67,60,100,0.15,"USD per sheet",2026-12-05,https://www.bibimodel.com/image/character-sheets/
+"Nano Banana 2.1",Image,"Professional headshots (1K)",66,59,95,0.075,"USD per headshot",2026-12-05,https://www.bibimodel.com/image/headshots/
+"Grok Image 2.0",Image,"Ecommerce product photos (1K)",66,63,100,0.1,"USD per photo",2026-11-01,https://www.bibimodel.com/image/product-photos/
+"Nano Banana 2.1",Image,"Character reference sheets (2K)",66,57,85,0.1,"USD per sheet",2026-12-05,https://www.bibimodel.com/image/character-sheets/
+"Grok Image 2.0",Image,"Social covers & thumbnails (1K)",65,61,100,0.1,"USD per cover",2026-12-05,https://www.bibimodel.com/image/social-covers/
+"FLUX 3 Image",Image,"Commercial & bilingual posters (1K)",65,67,90,0.11,"USD per poster",2026-11-01,https://www.bibimodel.com/image/posters/
+"Seedance 2.5",Video,"Realistic human video (5 s)",65,59,100,1.75,"USD per clip",2026-12-05,https://www.bibimodel.com/video/realistic-human-video/
+"FLUX 3 Image",Image,"Ecommerce product photos (1K)",63,60,94,0.1,"USD per photo",2026-11-01,https://www.bibimodel.com/image/product-photos/
+"FLUX 3 Image",Image,"Professional headshots (1K)",63,57,100,0.1,"USD per headshot",2026-12-05,https://www.bibimodel.com/image/headshots/
+"Grok Video 1.5",Video,"Vertical product video ads (10 s)",62,55,83,2.25,"USD per ad",2026-12-05,https://www.bibimodel.com/video/product-ads/
+"Grok Image 2.0",Image,"Professional headshots (1K)",61,54,100,0.1,"USD per headshot",2026-12-05,https://www.bibimodel.com/image/headshots/
+"Seedream 5.0 Pro",Image,"Character reference sheets (2K)",61,53,80,0.13,"USD per sheet",2026-12-05,https://www.bibimodel.com/image/character-sheets/
+"FLUX 3 Image",Image,"Social covers & thumbnails (1K)",60,52,100,0.1,"USD per cover",2026-12-05,https://www.bibimodel.com/image/social-covers/
+"Ideogram 4.5",Image,"Professional headshots (1K)",60,55,90,0.1,"USD per headshot",2026-12-05,https://www.bibimodel.com/image/headshots/
+"Ideogram 4.5",Image,"Commercial & bilingual posters (1K)",60,58,90,0.11,"USD per poster",2026-11-01,https://www.bibimodel.com/image/posters/
+"Recraft V4.1",Image,"Commercial & bilingual posters (1K)",59,47,90,0.07,"USD per poster",2026-11-01,https://www.bibimodel.com/image/posters/
+"Ideogram 4.5",Image,"Ecommerce product photos (1K)",59,62,75,0.12,"USD per photo",2026-11-01,https://www.bibimodel.com/image/product-photos/
+"FLUX 3 Video",Video,"Realistic human video (5 s)",59,51,88,1.5,"USD per clip",2026-12-05,https://www.bibimodel.com/video/realistic-human-video/
+"FLUX 3 Video",Video,"Vertical product video ads (10 s)",55,47,83,3,"USD per ad",2026-12-05,https://www.bibimodel.com/video/product-ads/
+"Recraft V4.1",Image,"Social covers & thumbnails (1K)",53,40,85,0.074,"USD per cover",2026-12-05,https://www.bibimodel.com/image/social-covers/
+"Kling 4.0",Video,"Vertical product video ads (10 s)",51,62,33,3.38,"USD per ad",2026-12-05,https://www.bibimodel.com/video/product-ads/
+"Seedance 2.5",Video,"Vertical product video ads (10 s)",51,48,67,3.5,"USD per ad",2026-12-05,https://www.bibimodel.com/video/product-ads/
+"Ideogram 4.5",Image,"Social covers & thumbnails (1K)",47,47,70,0.14,"USD per cover",2026-12-05,https://www.bibimodel.com/image/social-covers/
+"Ideogram 4.5",Image,"Character reference sheets (2K)",43,38,45,0.14,"USD per sheet",2026-12-05,https://www.bibimodel.com/image/character-sheets/
+"Recraft V4.1",Image,"Character reference sheets (2K)",38,38,65,0.4,"USD per sheet",2026-12-05,https://www.bibimodel.com/image/character-sheets/

@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this benchmark dataset or usable-cost leaderboard, please cite BiBi Model AI Benchmark Lab."
+title: "BiBi Model AI Benchmark & Usable-Cost Dataset (BiBi Score v2.0, 2026)"
+type: dataset
+authors:
+  - name: "BiBi Model AI Benchmark Lab"
+    website: "https://www.bibimodel.com"
+    email: "hello@bibimodel.com"
+date-released: "2026-12-19"
+version: "2.0.0"
+license: "CC-BY-4.0"
+url: "https://www.bibimodel.com/leaderboard/"
+repository-code: "https://github.com/fobell/bibimodel-ai-benchmark"
+keywords:
+  - ai-benchmark
+  - leaderboard
+  - text-to-image
+  - text-to-video
+  - seedance-2-6
+  - kling-4-5
+  - gpt-image-2-6
+  - nano-banana-3
+  - cost-per-usable-result

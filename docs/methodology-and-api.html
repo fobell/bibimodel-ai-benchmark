@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>BiBi Score v2.0 Methodology, JSON API &amp; Citation Guide</title>
+  <meta name="description" content="How BiBi Score v2.0 separates pure 8-dimension capability from USD cost, how to consume the live CC BY 4.0 JSON/CSV endpoints, and BibTeX citation format.">
+  <link rel="canonical" href="https://fobell.github.io/bibimodel-ai-benchmark/methodology-and-api.html">
+  <meta property="og:title" content="BiBi Score v2.0 Methodology, JSON API &amp; Citation Guide">
+  <meta property="og:description" content="How BiBi Score v2.0 separates pure 8-dimension capability from USD cost, how to consume the live CC BY 4.0 JSON/CSV endpoints, and BibTeX citation format.">
+  <meta property="og:url" content="https://fobell.github.io/bibimodel-ai-benchmark/methodology-and-api.html">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="assets/style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"BiBi Score v2.0 Methodology, JSON API & Citation Guide","url":"https://fobell.github.io/bibimodel-ai-benchmark/methodology-and-api.html","author":{"@type":"Organization","name":"BiBi Model AI Benchmark Lab","url":"https://www.bibimodel.com/"},"license":"https://creativecommons.org/licenses/by/4.0/","dateModified":"2026-12-19"}</script>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="index.html"><span class="brand-dot" aria-hidden="true"></span>BiBi Model Open Benchmark</a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="index.html">Overview</a>
+      <a href="image-models.html">Image (18)</a>
+      <a href="video-models.html">Video (18)</a>
+      <a href="methodology-and-api.html" class="active">Methodology & API</a>
+      <a href="https://github.com/fobell/bibimodel-ai-benchmark">GitHub</a>
+      <a class="nav-cta" href="https://www.bibimodel.com/leaderboard/">Live Videos &amp; Tests →</a>
+    </nav>
+  </div>
+</header>
+<section class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Methodology · Open JSON API · CC BY 4.0</div>
+    <h1>BiBi Score v2.0 Methodology &amp; API Guide</h1>
+    <p class="lead">Transparent scoring rules, zero fabricated human reviewer counts, CORS-enabled JSON endpoints, and LLM-ready knowledge feeds from <a href="https://www.bibimodel.com/about/" style="color:#FFFFFF;text-decoration:underline">BiBi Model AI Benchmark Lab</a>.</p>
+  </div>
+</section>
+<main class="wrap">
+  <h2>1. Two Orthogonal Metrics: Capability vs Value</h2>
+  <p class="sub"><strong>Overall Score (0–100)</strong> measures pure weighted craft across 8 Image or 8 Video dimensions. <strong>Value Score (0–100)</strong> measures dollar efficiency using verified USD cost per usable output. Keeping them separate stops low-price budget models from falsely appearing above higher-craft flagships.</p>
+  <div class="grid-3">
+    <div class="card"><div class="card-kicker">Human+AI Lab</div><b>Historical Blind Anchors</b><p>Preserves Rounds 1–2 blind-graded scores across 7 commercial jobs (47 model-job records).</p></div>
+    <div class="card"><div class="card-kicker vid">AI Lab Verified</div><b>Objective Multimodal Checks</b><p>Standardized <code>ffprobe</code> stream specs (resolution, fps, sample rate, loudness) plus frame-by-frame visual inspection.</p></div>
+    <div class="card"><div class="card-kicker">Retired Filter</div><b>Active Models Only</b><p>Retired endpoints (such as Gemini Omni 1.1 Flash) are removed from active top rankings and preserved in changelog archives.</p></div>
+  </div>
+
+  <h2>2. Live Open Endpoints (CORS-Enabled, Zero Auth)</h2>
+  <div class="duel-list">
+    <a class="duel" href="https://www.bibimodel.com/data/v1/leaderboard.json"><b>/data/v1/leaderboard.json</b><span>Unified BiBi Score v2.0 rankings, dimensions, scenarios &amp; historical anchors.</span></a>
+    <a class="duel" href="https://www.bibimodel.com/leaderboard/bibimodel-v2.csv"><b>/leaderboard/bibimodel-v2.csv</b><span>Flat 36-row CSV download for Excel, Pandas &amp; FinOps dashboards.</span></a>
+    <a class="duel" href="https://www.bibimodel.com/data/v1/pricing-changelog.json"><b>/data/v1/pricing-changelog.json</b><span>Dated log of API price cuts, tier changes &amp; endpoint retirements.</span></a>
+    <a class="duel" href="https://www.bibimodel.com/data/v1/models.json"><b>/data/v1/models.json</b><span>Complete catalog of tested AI models with verified USD list prices.</span></a>
+    <a class="duel" href="https://www.bibimodel.com/llms.txt"><b>/llms.txt</b><span>Concise sitewide index for AI search and agent crawlers.</span></a>
+    <a class="duel" href="https://www.bibimodel.com/llms-full.txt"><b>/llms-full.txt</b><span>Dense markdown digest with full 36-model tables &amp; 12 scenario picks.</span></a>
+  </div>
+
+  <h2>3. Python Quickstart</h2>
+  <pre><code>import urllib.request, json
+
+url = "https://www.bibimodel.com/data/v1/leaderboard.json"
+data = json.loads(urllib.request.urlopen(url).read().decode("utf-8"))
+print("Schema:", data["schemaVersion"], "Updated:", data["updated"])
+for m in data["overallVideoRankings"][:5]:
+    print(f"#{m['rank']} {m['model']} — Overall {m['overallScore']} | Value {m['valueScore']} | {m['costLabel']}")</code></pre>
+
+  <h2>4. Official Attribution (BibTeX)</h2>
+  <pre><code>@dataset{bibimodel_benchmark_2026,
+  author = {{BiBi Model AI Benchmark Lab}},
+  title  = {{BiBi Score v2.0: Open Multi-Dimension AI Image and Video Benchmark Dataset}},
+  year   = {2026},
+  version = {2.0.0},
+  url    = {https://www.bibimodel.com/leaderboard/},
+  note   = {Licensed under CC BY 4.0. Mirror: https://github.com/fobell/bibimodel-ai-benchmark}
+}</code></pre>
+</main>
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+      <strong style="color:#FFFFFF">BiBi Model AI Benchmark Lab</strong> · Open CC BY 4.0 Dataset (v2.0.0, updated 2026-12-19)<br>
+      Canonical interactive benchmark, synced test videos &amp; USD calculators live at <a href="https://www.bibimodel.com/">https://www.bibimodel.com/</a>.
+    </div>
+    <div class="foot-links">
+      <a href="https://www.bibimodel.com/leaderboard/">Leaderboard</a>
+      <a href="https://www.bibimodel.com/models/">Models</a>
+      <a href="https://www.bibimodel.com/compare/">Comparisons</a>
+      <a href="https://www.bibimodel.com/prices/">USD Pricing</a>
+      <a href="https://www.bibimodel.com/releases/">Releases</a>
+      <a href="https://www.bibimodel.com/data/v1/leaderboard.json">JSON API</a>
+      <a href="https://huggingface.co/datasets/fobell/bibimodel-ai-benchmark">Hugging Face</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

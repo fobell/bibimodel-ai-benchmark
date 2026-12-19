@@ -1,0 +1,37 @@
+category,rank,model,maker,tier,overall_score,value_score,avg_cost_usd,eval_method,best_for,evidence_url
+Image,1,"GPT Image 2.6 Pro","OpenAI",S,93.3,74.6,0.045,"AI Lab Verified","Overall flagship & exact multi-line text",https://www.bibimodel.com/models/gpt-image-2-6/
+Image,2,"Nano Banana 3","Google",S,93,71,0.06,"AI Lab Verified","Photoreal lighting & commercial posters",https://www.bibimodel.com/models/nano-banana-3/
+Image,3,"Seedream 5.5","ByteDance",S,91.6,73.5,0.045,"AI Lab Verified","Commercial design, RGBA alpha & charts",https://www.bibimodel.com/models/seedream-5-5/
+Image,4,"GPT Image 2.5","OpenAI",S,90.3,77.6,0.03,"Human+AI Lab","Proven R1–R2 reliability & headshots",https://www.bibimodel.com/compare/best-ai-image-model/
+Image,5,"Midjourney V8.2","Midjourney",S,89,70.5,0.05,"AI Lab Verified","Artistic mood, grain & editorial craft",https://www.bibimodel.com/models/midjourney-v8-2/
+Image,6,"Nano Banana Pro","Google",S,89,58.6,0.134,"AI Lab Verified","Clean 4K studio packs & keynotes",https://www.bibimodel.com/compare/nano-banana-vs-nano-banana-pro/
+Image,7,"GPT Image 2.6 Fast","OpenAI",A,87.5,80.7,0.02,"AI Lab Verified","Fast layout iteration, SVG & GIF API",https://www.bibimodel.com/models/gpt-image-2-6/
+Image,8,"Qwen Image 3.0","Alibaba",A,87.1,73.4,0.035,"AI Lab Verified","Structured infographics, posters & packaging",https://www.bibimodel.com/models/qwen-image-3-0/
+Image,9,"Kling Image 4.0","Kuaishou",A,86.3,75.7,0.028,"AI Lab Verified","Video-ready character & reference stills",https://www.bibimodel.com/models/kling-image-4-0/
+Image,10,"Seedream 5.0 Pro","ByteDance",A,85.6,63,0.076,"Human+AI Lab","Bilingual posters & balanced baselines",https://www.bibimodel.com/compare/seedream-5-5-vs-5-0-pro/
+Image,11,"Nano Banana 2.1","Google",A,84.1,61.7,0.08,"Human+AI Lab","Fast lifestyle & social covers",https://www.bibimodel.com/models/nano-banana-2-1/
+Image,12,"Niji 8","Midjourney",A,83.1,66.6,0.05,"AI Lab Verified","Anime, manga & cel-shaded scenes",https://www.bibimodel.com/models/niji-8/
+Image,13,"FLUX 3 Image","Black Forest Labs",A,82.5,56.4,0.112,"Human+AI Lab","Clean multi-ref photography API",https://www.bibimodel.com/compare/flux-vs-nano-banana/
+Image,14,"Grok Image 2.0","xAI",A,82.2,56.9,0.105,"Human+AI Lab","Consistent 2K character turnarounds",https://www.bibimodel.com/compare/best-ai-image-model/
+Image,15,"Midjourney V8.1","Midjourney",A,81,65.3,0.05,"AI Lab Verified","Stylized film stills & concept art",https://www.bibimodel.com/compare/midjourney-v8-2-vs-v8-1/
+Image,16,"Z-Image Turbo","Tongyi-MAI",B,78.6,86.1,0.008,"AI Lab Verified","Sub-cent Apache 2.0 local / ComfyUI",https://www.bibimodel.com/models/z-image-turbo/
+Image,17,"Ideogram 4.5","Ideogram",B,74.1,49.9,0.122,"Human+AI Lab","Graphic emblems & stylized badges",https://www.bibimodel.com/prices/ideogram-pricing/
+Image,18,"Recraft V4.1","Recraft",B,71.6,46.5,0.181,"Human+AI Lab","Flat icons & vector brand kits",https://www.bibimodel.com/image/ai-icon-and-svg-generator/
+Video,1,"Seedance 2.6","ByteDance",S,92.4,64.3,1.26,"AI Lab Verified","Overall flagship 1080p/4K & 70-ref physics",https://www.bibimodel.com/models/seedance-2-6/
+Video,2,"Kling 4.5 Preview","Kuaishou",S,91,63.7,1.25,"AI Lab Verified","15s–45s single takes & frame interpolation",https://www.bibimodel.com/models/kling-4-5/
+Video,3,"HappyWan Prime","Alibaba",S,89.3,63.3,1.2,"AI Lab Verified","Long Steadicam shots & 48 kHz audio",https://www.bibimodel.com/video/happywan-prime/
+Video,4,"Seedance 2.6 Flash","ByteDance",S,88,77.2,0.65,"AI Lab Verified","Fast native 1080p + 32 kHz audio",https://www.bibimodel.com/models/seedance-2-6/
+Video,5,"Wan 3.0 Prime","Alibaba",A,86.5,67.1,0.95,"AI Lab Verified","Multi-shot narrative & 30 fps clarity",https://www.bibimodel.com/video/wan-3-0-prime/
+Video,6,"PixVerse V7","PixVerse",A,85.8,69.4,0.85,"AI Lab Verified","Stylized music atmosphere & low $/s",https://www.bibimodel.com/models/pixverse-v7/
+Video,7,"Seedance 2.5","ByteDance",A,84.9,61.5,1.16,"Human+AI Lab","Video object removal & API baseline",https://www.bibimodel.com/models/seedance-2-5/
+Video,8,"MiniMax H3 Max","MiniMax",A,84.5,67.2,0.9,"AI Lab Verified","Expressive close-ups & 2K crispness",https://www.bibimodel.com/models/minimax-h3-max/
+Video,9,"Kling 4.0","Kuaishou",A,84.3,60.4,1.18,"Human+AI Lab","15-asset Omni Ref & 4K HDR output",https://www.bibimodel.com/models/kling-4-0/
+Video,10,"FLUX 3.1 Video","Black Forest Labs",A,83.1,60.3,1.15,"AI Lab Verified","Photoreal surface textures & optics",https://www.bibimodel.com/compare/flux-3-1-video-vs-flux-3/
+Video,11,"Grok Video 1.5","xAI",A,81.9,59.9,1.13,"Human+AI Lab","Realistic human voice & close-ups",https://www.bibimodel.com/compare/best-ai-video-model/
+Video,12,"MiniMax H3","MiniMax",A,81.5,79.2,0.5,"Human+AI Lab","Best budget value ($0.50) & 9:16 ads",https://www.bibimodel.com/models/minimax-h3/
+Video,13,"Gemini Omni 1.2 Flash","Google",A,80.5,87.3,0.35,"AI Lab Verified","Low-cost Cloud API & 48 kHz social clips",https://www.bibimodel.com/models/gemini-omni-1-2-flash/
+Video,14,"Vidu Q4","Shengshu",B,79.1,66.5,0.8,"AI Lab Verified","Multi-entity reference continuity",https://www.bibimodel.com/models/vidu-q4/
+Video,15,"Happy Horse 1.1","Happy Horse",B,77.7,68.7,0.7,"AI Lab Verified","Dynamic action & stylized motion",https://www.bibimodel.com/models/happy-horse-1-1/
+Video,16,"MAGI-2","Sand.ai",B,77,80.5,0.42,"AI Lab Verified","Physics-grounded & open-weight clips",https://www.bibimodel.com/models/magi-2/
+Video,17,"Wan 3.0","Alibaba",B,73.6,74.1,0.5,"Human+AI Lab","Low-cost B-roll & clean orbits",https://www.bibimodel.com/models/wan-3-0/
+Video,18,"Sora 2 (Legacy)","OpenAI",B,72.4,47.1,1.5,"AI Lab Verified","Historical benchmark baseline",https://www.bibimodel.com/compare/sora-alternatives/

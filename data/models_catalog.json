@@ -1,0 +1,317 @@
+{
+  "schemaVersion": "1.0.0",
+  "updated": "2026-12-19",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "sourceUrl": "https://www.bibimodel.com/models/",
+  "groups": [
+    {
+      "title": "Video",
+      "models": [
+        {
+          "slug": "seedance-2-6",
+          "name": "Seedance 2.6 & 2.6 Flash",
+          "maker": "ByteDance",
+          "latest": "16 Dec 2026",
+          "why": "Unveiled at Volcano Engine FORCE: up to 45 s continuous single takes, 70 multimodal references (50 images, 10 videos, 10 audio) and native 4K (Flash up to 1080p).",
+          "price": "Dreamina from $15/mo ($0 daily credits); BytePlus API rolling out",
+          "checked": "16 Dec 2026",
+          "china": "Yes (Jimeng & Volcano Engine Ark)"
+        },
+        {
+          "slug": "happywan-prime",
+          "name": "HappyWan Prime",
+          "maker": "Alibaba",
+          "latest": "7 Dec 2026",
+          "why": "Keyframes, multi-reference, edit and clip extension. Passed 6 of 8 realistic-human briefs with 0 failures in our lab test.",
+          "price": "$0.14/s at 720p API; $0.81 measured per 5 s clip",
+          "checked": "10 Dec 2026",
+          "china": "Global (fal & US Model Studio)"
+        },
+        {
+          "slug": "magi-2",
+          "name": "MAGI-2",
+          "maker": "Sand AI",
+          "latest": "24 Nov 2026",
+          "why": "Autoregressive 1080p video up to 30 s with native stereo audio. Hit 37 of 39 scripted beats across anime, explainer and 9:16 UGC ads.",
+          "price": "$0.08/s official list (~$0.42 per 5 s clip)",
+          "checked": "10 Dec 2026",
+          "china": "Global"
+        },
+        {
+          "slug": "seedance-2-5",
+          "name": "Seedance 2.5",
+          "maker": "ByteDance",
+          "latest": "31 Jul 2026",
+          "why": "Up to 30 s with native audio, multimodal references and provider-specific 4K modes. Passed all eight round 2 human-video checks.",
+          "price": "API from $0.118/s at 480p",
+          "china": "Yes (Volcano Engine Ark)",
+          "checked": "28 Nov 2026"
+        },
+        {
+          "slug": "kling-4-0",
+          "name": "Kling 4.0",
+          "maker": "Kuaishou",
+          "latest": "15 Oct 2026",
+          "why": "Clips up to 30 s, up to 15 reference assets or 10 keyframes. API resolution depends on the provider.",
+          "price": "API from $0.126/s",
+          "china": "Yes (Kling web)",
+          "checked": "28 Nov 2026"
+        },
+        {
+          "slug": "wan-3-0",
+          "name": "Wan 3.0",
+          "maker": "Alibaba",
+          "latest": "24 Aug 2026",
+          "why": "#1 text-to-video on Artificial Analysis (1174). Closed weights.",
+          "price": "$0.05–0.20/s",
+          "china": "Yes"
+        },
+        {
+          "slug": "gemini-omni-1-1-flash",
+          "name": "Gemini Omni 1.1 Flash",
+          "maker": "Google",
+          "latest": "~27 Aug 2026",
+          "why": "Version used in BiBi's first two video rounds. Google released the newer 1.2 Flash on 5 Nov 2026.",
+          "price": "~$0.10/s at 720p",
+          "china": "Unverified (global)"
+        },
+        {
+          "slug": "minimax-hailuo-h3",
+          "name": "MiniMax Hailuo H3 / H3 Max",
+          "maker": "",
+          "latest": "3 Aug 2026",
+          "why": "#3 on both Artificial Analysis video boards; up to 9 reference images.",
+          "price": "$0.05–0.08/s",
+          "china": "Unverified (global)"
+        },
+        {
+          "slug": "flux-3-video",
+          "name": "FLUX 3 Video / Max",
+          "maker": "Black Forest Labs",
+          "latest": "Max 20 Oct 2026",
+          "why": "#2 text-to-video on Arena; native audio.",
+          "price": "Not published",
+          "china": "Unverified (global)"
+        },
+        {
+          "slug": "grok-video-1-5",
+          "name": "Grok Video 1.5",
+          "maker": "xAI",
+          "latest": "Oct 2026",
+          "why": "Kept the person's identity in our first two video briefs but changed the street around a walking man.",
+          "price": "$1.13 measured per 5 s clip at 720p",
+          "china": "Unverified (global)"
+        },
+        {
+          "slug": "heygen-video-1",
+          "name": "HeyGen Video 1",
+          "maker": "",
+          "latest": "late Sep 2026",
+          "why": "#4 text-to-video on Artificial Analysis; cheapest strong model right now.",
+          "price": "~$0.015–0.03/s",
+          "china": "Unverified (global)"
+        },
+        {
+          "slug": "pixverse-v6",
+          "name": "PixVerse V6",
+          "maker": "",
+          "latest": "30 Mar 2026",
+          "why": "Multi-shot from one prompt and multi-shot storyboarding and on-screen captions.",
+          "price": "Not published",
+          "china": "Unverified (global)"
+        }
+      ],
+      "also": "Luma Ray3.2 (HDR, 16 keyframes), Vidu Q3 Pro, Grok Imagine Video 1.5, LTX-2.5 (open weights), Runway Gen-4.5",
+      "priceLabel": "Price"
+    },
+    {
+      "title": "Image",
+      "models": [
+        {
+          "slug": "nano-banana-3",
+          "name": "Nano Banana 3",
+          "maker": "Google",
+          "latest": "8 Dec 2026",
+          "why": "Binary-mask editing, 3–6 PNG layers, editable SVG and 8K upsampling. Passed 10/10 thumbnails and kept 6/6 products intact in our lab test.",
+          "price": "$0.0336 (1K) – $0.3402 (8K) API; $0.048 measured at 1K",
+          "checked": "10 Dec 2026",
+          "china": "Global (Gemini API & Google Flow)"
+        },
+        {
+          "slug": "bria-fibo-2",
+          "name": "Bria Fibo 2",
+          "maker": "Bria",
+          "latest": "Fibo 2.0",
+          "why": "Structured image generation and targeted editing. Its background mode composites the original product over the new scene.",
+          "price": "$0.032 per image on the Bria API for generation or editing",
+          "checked": "30 Nov 2026",
+          "china": "Unverified (global)"
+        },
+        {
+          "slug": "gpt-image-2-6",
+          "name": "GPT Image 2.6 Flare / Sunburst",
+          "maker": "OpenAI",
+          "latest": "4 Nov 2026",
+          "why": "Two documented models for image generation and editing. Our published image benchmarks use GPT Image 2.5.",
+          "price": "Metered by token on the OpenAI API",
+          "checked": "29 Nov 2026",
+          "china": "Unverified (global)"
+        },
+        {
+          "slug": "gpt-image-2-5",
+          "name": "GPT Image 2.5 Sunburst / Flare",
+          "maker": "OpenAI",
+          "latest": "8 Sep 2026",
+          "why": "#1 and #2 on both Artificial Analysis and Arena text-to-image. In our 10-poster test (31 Oct) it rendered every requested poster headline accurately.",
+          "price": "~$0.006–$0.21 API; $0.025 measured at 1K medium",
+          "china": "Unverified (global)"
+        },
+        {
+          "slug": "nano-banana-2-1",
+          "name": "Nano Banana 2.1",
+          "maker": "Google",
+          "latest": "6 Oct 2026",
+          "why": "Up to 14 reference images (4 characters, 10 objects), so it is the character-consistency benchmark.",
+          "price": "~$0.034",
+          "china": "Unverified (global)"
+        },
+        {
+          "slug": "seedream-5-0-pro",
+          "name": "Seedream 5.0 Pro",
+          "maker": "ByteDance",
+          "latest": "12 Aug 2026",
+          "why": "Strong layout adherence; multi-line poster and product text stable.",
+          "price": "from $0.045",
+          "china": "Yes"
+        },
+        {
+          "slug": "midjourney-v8-1",
+          "name": "Midjourney V8.1",
+          "maker": "",
+          "latest": "30 Apr 2026",
+          "why": "Still the taste benchmark; weak on exact text.",
+          "price": "$10–120/mo",
+          "china": "Unverified (global)"
+        },
+        {
+          "slug": "flux-3-image",
+          "name": "FLUX 3 Image",
+          "maker": "Black Forest Labs",
+          "latest": "announced 23 Jul 2026",
+          "why": "Native 4K and layout control with bounding boxes.",
+          "price": "Not published",
+          "china": "Unverified (global)"
+        },
+        {
+          "slug": "ideogram-4-6",
+          "name": "Ideogram 4.6",
+          "maker": "Ideogram",
+          "latest": "19 Nov 2026",
+          "why": "2K and 4K generation, targeted masks and optional transparency. Published BiBi samples use 4.5.",
+          "price": "from $0.008 per image on Ideogram API",
+          "checked": "28 Nov 2026",
+          "china": "Unverified (global)"
+        },
+        {
+          "slug": "ideogram-4-5",
+          "name": "Ideogram 4.5",
+          "maker": "Ideogram",
+          "latest": "Oct 2026",
+          "why": "Strong on typography. In our 10-poster test (31 Oct) it strong on display typography with rare single-glyph slips.",
+          "price": "$0.10 measured per 1K image",
+          "china": "Unverified (global)"
+        },
+        {
+          "slug": "recraft-v4-1",
+          "name": "Recraft V4.1",
+          "maker": "",
+          "latest": "14 May 2026",
+          "why": "Native SVG for logos and icons; text unreliable past ~5 words.",
+          "price": "$0.035",
+          "china": "Unverified (global)"
+        },
+        {
+          "slug": "grok-image-2-0",
+          "name": "Grok Image 2.0",
+          "maker": "xAI",
+          "latest": "Oct 2026",
+          "why": "In our tests (31 Oct) it rendered every requested poster headline accurately and changed nothing on 8 of 8 product shots.",
+          "price": "$0.10 measured per 1K image",
+          "china": "Unverified (global)"
+        },
+        {
+          "slug": "qwen-image-3-0",
+          "name": "Qwen-Image 3.0",
+          "maker": "Alibaba",
+          "latest": "~Jul 2026",
+          "why": "Readable 10-px text and infographic grids; invite-only API.",
+          "price": "Not published",
+          "china": "Likely"
+        }
+      ],
+      "also": "Krea 3 (15 Oct), MAI-Image-2.6, Grok Imagine Image 2.0, Adobe Firefly Image 5",
+      "priceLabel": "Price"
+    },
+    {
+      "title": "Writing, work and study (chat models)",
+      "models": [
+        {
+          "slug": "claude-opus-5-5",
+          "name": "Claude Opus 5.5",
+          "maker": "Anthropic",
+          "latest": "22 Sep 2026",
+          "why": "#2 on the Artificial Analysis Intelligence Index (58); leads WebDev Arena; most-praised prose.",
+          "price": "$4 / $20",
+          "china": "No"
+        },
+        {
+          "slug": "gpt-6-family",
+          "name": "GPT-6 family",
+          "maker": "OpenAI",
+          "latest": "Astra 3 Sep; in ChatGPT for all 7 Oct; 6.1 Sol 29 Sep; 6.1 Terra 26 Oct",
+          "why": "Most-used assistant; Sol is near Astra at under a quarter of the cost.",
+          "price": "Astra $10/$50, Sol $2/$10",
+          "china": "No"
+        },
+        {
+          "slug": "gemini-4-argon",
+          "name": "Gemini 4 Argon",
+          "maker": "Google",
+          "latest": "GA 13 Oct 2026",
+          "why": "Best long-document recall and a low hallucination rate. Gemini 4 Carbon (#1 on Artificial Analysis, 59) is partner-only for now.",
+          "price": "$2/$10 offer, then $4/$20",
+          "china": "No"
+        },
+        {
+          "slug": "deepseek-v4-1-flash-1017",
+          "name": "DeepSeek V4.1 Flash-1017",
+          "maker": "",
+          "latest": "17 Oct 2026",
+          "why": "#1 on OpenRouter by tokens; MIT open weights; very cheap.",
+          "price": "~$0.15 / $0.60",
+          "china": "Yes"
+        },
+        {
+          "slug": "kimi-k3-1-pro",
+          "name": "Kimi K3.1 Pro",
+          "maker": "Moonshot",
+          "latest": "23 Oct 2026",
+          "why": "Best open-weights score on Artificial Analysis (46); strong long PDFs.",
+          "price": "$2 / $10",
+          "china": "Yes"
+        },
+        {
+          "slug": "doubao-2-1-pro",
+          "name": "Doubao 2.1 Pro",
+          "maker": "ByteDance",
+          "latest": "23 Jun 2026",
+          "why": "High-volume consumer assistant; natural conversational and social copy.",
+          "price": "~$0.83 / $4.15",
+          "china": "Yes"
+        }
+      ],
+      "also": "Qwen3.8-Max, GLM-5.3, Grok 4.7, Meta Muse Wonder, Tencent Hy4 preview (Yuanbao)",
+      "priceLabel": "API price per 1M tokens (in/out)"
+    }
+  ]
+}

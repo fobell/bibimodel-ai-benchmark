@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fobell.github.io/bibimodel-ai-benchmark/sitemap.xml

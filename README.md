@@ -6,7 +6,7 @@
 [![Kling 4.5 Preview #2 Video](https://www.bibimodel.com/badges/kling-4-5.svg)](https://www.bibimodel.com/models/kling-4-5/)
 [![Nano Banana 3 #2 Image](https://www.bibimodel.com/badges/nano-banana-3.svg)](https://www.bibimodel.com/models/nano-banana-3/)
 
-Open **CC BY 4.0** benchmark data from **[BiBi Model AI Benchmark Lab](https://www.bibimodel.com/)** comparing **36 active AI image (18) and video (18) generation models** across **8 capability dimensions each** — updated **2026-12-19**.
+Open **CC BY 4.0** benchmark data from **[BiBi Model AI Benchmark Lab](https://www.bibimodel.com/)** comparing **36 active AI image (18) and video (18) generation models** across **8 capability dimensions each** — updated **2026-12-27**.
 
 - **Interactive Side-by-Side Portal (Synced Videos & Images):** [https://www.bibimodel.com/leaderboard/](https://www.bibimodel.com/leaderboard/)
 - **Open Data Explorer (GitHub Pages):** [https://fobell.github.io/bibimodel-ai-benchmark/](https://fobell.github.io/bibimodel-ai-benchmark/)

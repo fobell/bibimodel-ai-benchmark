@@ -1,23 +1,28 @@
 cff-version: 1.2.0
-message: "If you use this benchmark dataset or usable-cost leaderboard, please cite BiBi Model AI Benchmark Lab."
-title: "BiBi Model AI Benchmark & Usable-Cost Dataset (BiBi Score v2.0, 2026)"
-type: dataset
-authors:
-  - name: "BiBi Model AI Benchmark Lab"
-    website: "https://www.bibimodel.com"
-    email: "hello@bibimodel.com"
-date-released: "2026-12-19"
+message: "If you use this benchmark dataset or pricing log, please cite BiBi Model AI Benchmark Lab."
+title: "BiBi Model AI Benchmark Dataset: Blind Quality, Objective File Checks & Cost per Usable Result"
 version: "2.0.0"
+date-released: "2026-12-27"
 license: "CC-BY-4.0"
 url: "https://www.bibimodel.com/leaderboard/"
-repository-code: "https://github.com/fobell/bibimodel-ai-benchmark"
+repository-artifact: "https://www.bibimodel.com/data/v1/leaderboard.json"
+authors:
+  - family-names: "Fan"
+    given-names: "Fobell"
+    affiliation: "BiBi Model AI Benchmark Lab"
+  - family-names: "Fan"
+    given-names: "Junbao"
+    affiliation: "BiBi Model AI Benchmark Lab"
+  - family-names: "Zhou"
+    given-names: "Yicheng"
+    affiliation: "BiBi Model AI Benchmark Lab"
+  - family-names: "Zhang"
+    given-names: "Shitao"
+    affiliation: "BiBi Model AI Benchmark Lab"
 keywords:
   - ai-benchmark
-  - leaderboard
   - text-to-image
-  - text-to-video
-  - seedance-2-6
-  - kling-4-5
-  - gpt-image-2-6
-  - nano-banana-3
+  - image-to-video
+  - text-to-speech
   - cost-per-usable-result
+  - blind-evaluation

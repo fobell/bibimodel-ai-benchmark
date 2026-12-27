@@ -13,6 +13,7 @@ Open **CC BY 4.0** benchmark data from **[BiBi Model AI Benchmark Lab](https://w
 - **Live JSON API (CORS-Enabled, Zero Auth):** [https://www.bibimodel.com/data/v1/leaderboard.json](https://www.bibimodel.com/data/v1/leaderboard.json)
 - **Flat CSV Download:** [https://www.bibimodel.com/leaderboard/bibimodel-v2.csv](https://www.bibimodel.com/leaderboard/bibimodel-v2.csv)
 - **Hugging Face Dataset Mirror:** [https://huggingface.co/datasets/fobell/bibimodel-ai-benchmark](https://huggingface.co/datasets/fobell/bibimodel-ai-benchmark)
+- **Official YouTube Lab Clips (1080p + Native Audio):** [https://www.youtube.com/@bibimodellab](https://www.youtube.com/@bibimodellab)
 
 ## Why BiBi Score v2.0?
 
